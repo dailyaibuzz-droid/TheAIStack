@@ -1,0 +1,17 @@
+$ python chunk.py
+
+12 chunks from 3 documents
+
+chunk[7] (embeddings.md):
+So if meaning is distance, how does a computer actually
+measure how related two pieces of text are? It measures
+the angle between their two vectors, using something
+called cosine similarity...
+
+$ python embed.py
+
+12 chunks -> 12 vectors
+each vector: 768 numbers
+vector[0] starts: [0.01, 0.073, -0.152, -0.087, 0.01] ...
+
+(nomic-embed-text, local — captured 2026-07-21, unedited)

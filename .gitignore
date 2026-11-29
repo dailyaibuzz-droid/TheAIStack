@@ -1,0 +1,8 @@
+.venv/
+db/
+db_smoke/
+__pycache__/
+outputs/
+gguf/
+adapters/
+*.mp4

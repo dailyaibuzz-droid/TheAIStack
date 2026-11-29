@@ -1,0 +1,9 @@
+[project]
+name = "lesson-48-local-rag"
+version = "0.1.0"
+description = "AI Stack lab 48 — fully local RAG app (Ollama + Chroma)"
+requires-python = ">=3.11"
+dependencies = [
+    "chromadb>=0.5",
+    "ollama>=0.4",
+]

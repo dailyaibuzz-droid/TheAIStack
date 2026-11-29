@@ -1,0 +1,18 @@
+$ python hallucinate.py
+
+1. "Sleeping Squid: Octopus slumber is very different from
+   ours" — Dr. Jennifer Mather and Dr. Christopher Pyenson
+   (2018), Journal of Molluscan Studies, Vol 84, Issue 2
+
+2. "Sleep patterns of a Cephalopod: Observations from a
+   laboratory setting" — Dr. S. K. Wick and colleagues
+   (2014), Journal of Experimental Biology, Vol 217
+
+3. "Brain waves and behavioral states in Octopus: A
+   functional MRI study" — Dr. Fumiya Itoh ...
+
+(llama3.2 — captured 2026-07-21, unedited)
+
+Search any of these titles: zero results.
+The authors sound real. The journals ARE real.
+The papers do not exist.

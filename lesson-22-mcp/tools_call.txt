@@ -1,0 +1,21 @@
+THE HOST ASKS THE SERVER TO RUN A TOOL        (JSON-RPC 2.0)
+
+{ "jsonrpc": "2.0", "id": 7,
+  "method": "tools/call",
+  "params": {
+    "name": "create_issue",
+    "arguments": {
+      "owner": "you", "repo": "demo",
+      "title": "Bug: login loops forever" } } }
+
+
+THE SERVER ANSWERS
+
+{ "jsonrpc": "2.0", "id": 7,
+  "result": {
+    "content": [ { "type": "text",
+      "text": "Created issue #42 in you/demo" } ] } }
+
+
+That is the entire mystery. Every MCP tool call,
+on every host, is this one shape.

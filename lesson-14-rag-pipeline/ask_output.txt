@@ -1,0 +1,19 @@
+$ python ask.py
+
+Q: Why does RAG beat fine-tuning when the facts keep changing?
+
+Top source: what-is-rag.md
+
+RAG (Retrieval Augmented Generation) beats fine-tuning because
+it allows the model to access outside knowledge by retrieving
+relevant documents from a data source and using them as context,
+rather than relying solely on its frozen memory. This approach
+enables the model to answer questions based on real information
+provided by the user, rather than just memorized facts.
+
+Source: [what-is-rag.md](https://github.com/First20hours/
+RAG/blob/master/docs/what-is-rag.md)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                         this link is INVENTED. keep reading.
+
+(llama3.2 + nomic-embed-text, local — captured 2026-07-21)

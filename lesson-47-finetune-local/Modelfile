@@ -1,0 +1,6 @@
+# Import the fine-tuned GGUF into Ollama:
+#   ollama create commit-writer -f Modelfile
+#   ollama run commit-writer "Cache exchange rates for an hour"
+FROM ./gguf/unsloth.Q4_K_M.gguf
+PARAMETER temperature 0.3
+SYSTEM You write git commit messages in the house style: conventional-commit header under 50 chars, imperative mood, then a short bullet body.

@@ -1,0 +1,7 @@
+$ python predict.py
+
+Tokyo    -> "...fluent in Japanese."
+Madrid   -> "...fluent in Spanish."
+Cairo    -> "...fluent in Egyptian"
+
+(llama3.2, temperature 0 — captured 2026-07-21, unedited)
