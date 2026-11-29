@@ -1,0 +1,3 @@
+# Python >= 3.10 standard library only (urllib, json, re, math, collections)
+# Local runtime: ollama pull llama3.2 && ollama pull nomic-embed-text
+# Optional PDF table parser mentioned in Open-Source Radar: docling>=2.0.0

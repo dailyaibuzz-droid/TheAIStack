@@ -1,0 +1,9 @@
+{
+  "pure_cloud_secrets_leaked": 14,
+  "total_sensitive_secrets": 14,
+  "flat_local_rag_score": "5/8",
+  "hybrid_airlock_score": "8/8",
+  "hybrid_secrets_leaked": 0,
+  "local_traffic_share": 0.625,
+  "elapsed_seconds": 9.35
+}

@@ -1,0 +1,6 @@
+Document: 113,591 chars | Chat: llama3.2:latest | Embed: nomic-embed-text:latest
+4K Native Tokens Read: 2050 (dropped early contract!)
+v1 Prompt Tokens Reported: 20416
+naive_4k        :  8/20 ( 40.0%) in 27.35s
+tutorial_rag    : 16/20 ( 80.0%) in 14.65s
+fde_prod_rag    : 19/20 ( 95.0%) in 27.74s

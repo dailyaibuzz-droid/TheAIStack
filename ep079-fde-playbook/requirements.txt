@@ -1,0 +1,2 @@
+# Python >= 3.10 standard library only (urllib, json, re, math, dataclasses)
+# Local runtime: ollama pull llama3.2 && ollama pull nomic-embed-text

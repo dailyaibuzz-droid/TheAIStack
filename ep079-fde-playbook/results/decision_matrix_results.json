@@ -1,0 +1,66 @@
+[
+  {
+    "ticket_id": "T01",
+    "title": "Validate IBAN checksums & ISO-8601 invoice dates at 80k/day",
+    "naive_wrapper": "Frontier Agent API",
+    "naive_result": "FAIL (1000x slower & nondeterministic vs 5-line regex)",
+    "fde_choice": "1. Deterministic Python / SQL (Zero LLM)",
+    "passed": true
+  },
+  {
+    "ticket_id": "T02",
+    "title": "Extract 9 typed fields from messy vendor PDFs into Postgres",
+    "naive_wrapper": "Frontier Agent API",
+    "naive_result": "FAIL (Raw PII/contracts exfiltrated to public cloud)",
+    "fde_choice": "2. Local LLM + Pydantic JSON Schema",
+    "passed": true
+  },
+  {
+    "ticket_id": "T03",
+    "title": "Answer exact SKU & SLA clause questions over 4,000 private MSAs",
+    "naive_wrapper": "Frontier Agent API",
+    "naive_result": "FAIL (Raw PII/contracts exfiltrated to public cloud)",
+    "fde_choice": "3. Hybrid RAG (BM25 + Vector DB + Quote Gate)",
+    "passed": true
+  },
+  {
+    "ticket_id": "T04",
+    "title": "Trace which 3rd-party subprocessor touches EU patient records across 6 contracts",
+    "naive_wrapper": "Frontier Agent API",
+    "naive_result": "FAIL (Raw PII/contracts exfiltrated to public cloud)",
+    "fde_choice": "4. Local GraphRAG (Entity Graph + Vector DB)",
+    "passed": true
+  },
+  {
+    "ticket_id": "T05",
+    "title": "Compute live SLA refund credits from billing SQL + contract tier",
+    "naive_wrapper": "Frontier Agent API",
+    "naive_result": "FAIL (Raw PII/contracts exfiltrated to public cloud)",
+    "fde_choice": "5. Deterministic Tool Loop / MCP + Read-Only SQL",
+    "passed": true
+  },
+  {
+    "ticket_id": "T06",
+    "title": "Execute multi-step chargeback dispute workflow with $5K human approval gate",
+    "naive_wrapper": "Frontier Agent API",
+    "naive_result": "FAIL (Raw PII/contracts exfiltrated to public cloud)",
+    "fde_choice": "6. Explicit State Graph (LangGraph / Python DAG)",
+    "passed": true
+  },
+  {
+    "ticket_id": "T07",
+    "title": "Resolve contradictory indemnity clauses across M&A agreements without leaking PII",
+    "naive_wrapper": "Frontier Agent API",
+    "naive_result": "FAIL (Raw PII/contracts exfiltrated to public cloud)",
+    "fde_choice": "7. Hybrid Airlock (Local Graph/RAG + Redacted Frontier)",
+    "passed": true
+  },
+  {
+    "ticket_id": "T08",
+    "title": "Classify 250,000 support tickets/day into 42 internal routing queues under 120ms",
+    "naive_wrapper": "Frontier Agent API",
+    "naive_result": "FAIL (Raw PII/contracts exfiltrated to public cloud)",
+    "fde_choice": "8. LoRA Distillation onto Small Local Model (3B/8B)",
+    "passed": true
+  }
+]
